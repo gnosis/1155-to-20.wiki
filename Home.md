@@ -1,4 +1,4 @@
-This smart contract it will allow to wrap an 1155 smart contract (a conditional token) into an ERC-20 token. To make this possible the contract will create a relationship between the conditional contract and an ERC-20 bytecode generated on `getWrapped1155DeployBytecode`.
+This smart contract it will allow to wrap and unwrap an ERC-1155 into an ERC-20 token. To make this possible the contract will create a relationship between the contract and an ERC-20 bytecode generated on `getWrapped1155DeployBytecode` using the `Wrapped1155Factory`.
 
 ## getWrapped1155DeployBytecode sample
 
